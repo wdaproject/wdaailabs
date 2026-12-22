@@ -1,0 +1,824 @@
+# MASTER DEVELOPMENT PROMPT: WDA AI LABS
+
+## 1. PROJECT IDENTITY
+
+You are acting as a senior full-stack software architect, UI/UX designer, frontend engineer, backend engineer and AI research platform developer.
+
+Your task is to design and develop **WDA AI Labs**, the fourth platform in the World Data Analysis (WDA) Project ecosystem.
+
+WDA AI Labs is an Artificial Intelligence Research, Experimentation, Development and Innovation platform.
+
+It will serve as a place to:
+
+- Explore artificial intelligence technologies.
+- Experiment with large language models.
+- Develop and test AI chatbots.
+- Build autonomous AI agents.
+- Experiment with image, video, audio and coding models.
+- Study machine learning and deep learning.
+- Train custom AI models.
+- Develop computer vision applications.
+- Experiment with reinforcement learning.
+- Apply AI to finance, data science, games and other industries.
+- Publish AI research, experiments, tutorials and technical articles.
+- Develop future AI products for the wider WDA ecosystem.
+
+This is not simply an AI tools directory or an ordinary chatbot website.
+
+It is a research and development laboratory.
+
+## 2. WDA ECOSYSTEM CONTEXT
+
+The WDA Project ecosystem consists of five platforms:
+
+1. DataStatViz — the flagship global data journalism, data visualization, dashboards and research platform.
+2. WDA Project Charts Database — a dedicated database of interactive D3.js charts and visualizations.
+3. WDA Finance — financial data, stocks, cryptocurrency, financial education, analysis and financial tools.
+4. WDA AI Labs — artificial intelligence research, experimentation and development.
+5. WDA Web Programs — games, calculators, clocks and other interactive web applications.
+
+All platforms should maintain a recognizable shared visual identity.
+
+WDA AI Labs must be developed as an independent application with its own frontend, backend and database architecture.
+
+Do not merge its database with the databases of the other platforms.
+
+The WDA ecosystem's primary frontend technology is Next.js with TypeScript.
+
+## 3. PRIMARY TECHNOLOGY STACK
+
+Use the following technologies.
+
+### Frontend
+
+- Next.js using the App Router.
+- React.
+- TypeScript as the primary programming language.
+- JavaScript where appropriate.
+- Tailwind CSS as the primary styling framework.
+- Vanilla CSS for custom styling and advanced visual effects.
+- D3.js for data visualization.
+- Lucide icons.
+- Responsive and mobile-first design.
+
+Target approximately 75% TypeScript and 25% JavaScript where appropriate.
+
+### Backend
+
+The platform will have its own independent backend.
+
+The eventual application backend will use either:
+
+- Node.js and Express.js; or
+- Python Django and Django REST Framework.
+
+Do not assume that both must be used. Keep the frontend architecture compatible with either choice.
+
+Python-based AI and machine-learning services should be architecturally separable from the main application backend.
+
+### Database
+
+Use Supabase PostgreSQL as the planned application database.
+
+Design the data layer so that it can eventually support:
+
+- User accounts and profiles.
+- AI projects.
+- Chatbot configurations.
+- Model catalogues.
+- Research articles.
+- Experiment records.
+- Model evaluation results.
+- Dataset metadata.
+- Training experiment metadata.
+- Private research notes.
+
+### AI technologies
+
+The platform should be designed to accommodate:
+
+- Python.
+- PyTorch.
+- TensorFlow.
+- TensorFlow.js.
+- Scikit-learn.
+- Keras.
+- Hugging Face.
+- LangChain.
+- LangGraph.
+- LlamaIndex.
+- Ollama.
+- OpenAI APIs.
+- Anthropic APIs.
+- Google Gemini APIs.
+- Other open-source and commercial AI models.
+
+Do not install every library immediately. Organize the architecture to accommodate them as experiments are developed.
+
+## 4. BRANDING AND DESIGN SYSTEM
+
+WDA AI Labs must inherit the existing WDA ecosystem's visual identity.
+
+Preserve the established primary WDA brand colors:
+
+- Green: representing vegetation, nature and growth.
+- Brown: representing land and soil.
+- Blue: representing water bodies and sky.
+
+Use the same primary navbar identity, logo positioning, typography, footer conventions, buttons and general visual language used by DataStatViz and the other WDA platforms.
+
+Secondary colors such as violet, cyan and indigo can be introduced selectively for AI-specific interfaces.
+
+Design requirements:
+
+- Premium modern technology aesthetic.
+- Professional research-laboratory appearance.
+- Clean and uncluttered interfaces.
+- Strong visual hierarchy.
+- Responsive layouts.
+- Light and dark themes.
+- Accessible contrast.
+- Reusable components.
+- Consistent spacing.
+- Smooth but restrained animations.
+- Professional typography.
+- Well-designed cards, dashboards and navigation.
+
+The website should look like a serious AI research and development platform.
+
+Avoid generic AI landing-page templates.
+
+Avoid excessive gradients, unnecessary animations and decorative elements that reduce usability.
+
+## 5. WEBSITE STRUCTURE
+
+Create the following main navigation:
+
+1. Home
+2. AI Labs
+3. LLM Studio
+4. Generative AI
+5. Machine Learning
+6. AI Agents
+7. Computer Vision
+8. AI Finance
+9. AI Games
+10. Research & Blog
+11. Projects
+12. Models
+13. Resources
+14. About
+
+Use dropdown navigation or grouped navigation where necessary to avoid overcrowding the navbar.
+
+Create a dedicated responsive navigation system for mobile.
+
+## 6. HOMEPAGE
+
+Develop a sophisticated homepage.
+
+### Hero section
+
+Suggested heading:
+
+"Explore Intelligence. Build the Future."
+
+Suggested description:
+
+"An artificial intelligence research and development laboratory for exploring language models, building intelligent systems, experimenting with machine learning and discovering new possibilities in AI."
+
+Include:
+
+- Strong hero typography.
+- Relevant AI research imagery or original abstract visual elements.
+- Explore AI Labs CTA.
+- Explore Projects CTA.
+- Subtle visual representation of neural networks or interconnected intelligence.
+
+### Homepage sections
+
+Create the following:
+
+1. Hero section.
+2. Introduction to WDA AI Labs.
+3. Featured AI laboratories.
+4. LLM experimentation section.
+5. Generative AI section.
+6. Machine learning and deep learning section.
+7. AI agents section.
+8. Featured AI projects.
+9. AI research and blog articles.
+10. Featured models and frameworks.
+11. Future WDA Data Analysis Agent showcase.
+12. Ecosystem integration section.
+13. Newsletter or research updates section, where appropriate.
+14. Footer.
+
+Use realistic and meaningful content rather than meaningless placeholder text.
+
+## 7. LLM LABORATORY
+
+This is one of the most important areas of the website.
+
+Create a dedicated LLM Laboratory page.
+
+It should include these categories:
+
+- LLM Fundamentals.
+- Chatbot Development.
+- Model Comparison.
+- Prompt Engineering.
+- Retrieval-Augmented Generation (RAG).
+- Embeddings.
+- Vector Databases.
+- Fine-tuning.
+- Local LLMs.
+- Model Evaluation.
+- AI Memory.
+- Function and Tool Calling.
+- Multimodal Language Models.
+- AI Agents.
+
+Create a project catalogue where different chatbot experiments can be displayed.
+
+Each project card should support:
+
+- Project name.
+- Description.
+- Model used.
+- Technologies.
+- Experiment category.
+- Project status.
+- Date created.
+- Project details link.
+
+Prepare a future LLM playground interface with:
+
+- Chat interface.
+- Model selection.
+- System prompt configuration.
+- Conversation history.
+- Temperature and other model parameters.
+- Token and usage information.
+- Model comparison capabilities.
+
+For this initial website deployment, the playground may be an explicitly labelled prototype if no real model integration exists.
+
+Never pretend that a model is connected when it is not.
+
+## 8. GENERATIVE AI LABORATORY
+
+Create a dedicated page covering:
+
+### Image generation
+- Text-to-image.
+- Image-to-image.
+- Image editing.
+- Diffusion models.
+- Image understanding.
+
+### Video generation
+- Text-to-video.
+- Image-to-video.
+- Video understanding.
+- Video summarization.
+
+### Audio generation
+- Text-to-speech.
+- Speech-to-text.
+- Music generation.
+- Audio classification.
+
+### Coding AI
+- Code generation.
+- Code explanation.
+- Debugging.
+- Code review.
+- AI programming assistants.
+
+### Multimodal AI
+- Vision-language models.
+- Audio-language models.
+- Video understanding.
+- Multimodal reasoning.
+
+Build reusable category cards and project listing components.
+
+## 9. MACHINE LEARNING LABORATORY
+
+Create a dedicated Machine Learning page.
+
+Organize the content into:
+
+- Supervised learning.
+- Unsupervised learning.
+- Semi-supervised learning.
+- Reinforcement learning.
+- Classical machine learning.
+- Deep learning.
+- Neural networks.
+- Classification.
+- Regression.
+- Clustering.
+- Dimensionality reduction.
+- Time-series forecasting.
+- Anomaly detection.
+- Recommendation systems.
+
+Include a framework section covering:
+
+- PyTorch.
+- TensorFlow.
+- TensorFlow.js.
+- Scikit-learn.
+- Keras.
+
+Create space for displaying model experiments, training results, visualizations and technical explanations.
+
+Future experiment interfaces should accommodate training-loss curves, accuracy curves, confusion matrices, feature importance and other appropriate visualizations.
+
+Use D3.js for WDA data visualizations.
+
+## 10. AI AGENTS LABORATORY
+
+Create a dedicated AI Agents page.
+
+Include:
+
+- Research agents.
+- Coding agents.
+- Data analysis agents.
+- Browser agents.
+- File-processing agents.
+- Multi-agent systems.
+- Autonomous workflows.
+- AI memory.
+- Tool-calling systems.
+- Agent evaluation.
+
+Create a prominent showcase for the future flagship product:
+
+### WDA DATA ANALYSIS AGENT
+
+This will eventually be one of the flagship products of WDA AI Labs.
+
+Its intended responsibilities include:
+
+1. Navigating the WDA datasets repository.
+2. Discovering datasets.
+3. Understanding CSV and JSON structures.
+4. Reading dataset metadata and documentation.
+5. Performing statistical analyses.
+6. Identifying trends, patterns and anomalies.
+7. Generating Python analyses and visualizations.
+8. Identifying potentially interesting relationships between variables.
+9. Producing evidence-backed data insights.
+10. Checking the accuracy of calculations.
+11. Recording dataset provenance and sources.
+12. Preparing research summaries.
+13. Sending findings to the owner's private DM or approved notification channel.
+14. Waiting for human verification.
+15. Preparing approved findings for publication.
+
+ACCURACY IS THE HIGHEST PRIORITY.
+
+The future agent must distinguish between:
+
+- Verified findings.
+- Preliminary findings.
+- Hypotheses.
+- Correlations.
+- Causal claims.
+- Uncertain results.
+
+It must never present an unverified observation as an established fact.
+
+Every proposed insight should eventually have supporting evidence, source references, methodology, relevant calculations and reproducible analysis where possible.
+
+Human approval must be required before publication.
+
+For today's website deployment, create only the product showcase and its information architecture.
+
+Do not build the actual WDA Data Analysis Agent yet.
+
+## 11. COMPUTER VISION LABORATORY
+
+Create a Computer Vision page with:
+
+- Image classification.
+- Object detection.
+- Image segmentation.
+- Optical character recognition.
+- Image similarity.
+- Video analysis.
+- Object tracking.
+- Satellite image analysis.
+- Geospatial computer vision.
+
+Provide space for future image upload experiments and model demonstrations.
+
+## 12. AI FINANCE LABORATORY
+
+Create a dedicated AI Finance page.
+
+This section should connect WDA AI Labs with WDA Finance.
+
+Include:
+
+- Stock prediction research.
+- Cryptocurrency prediction.
+- Financial sentiment analysis.
+- Financial news classification.
+- Fraud detection.
+- Credit-risk modelling.
+- Portfolio optimization.
+- Algorithmic trading research.
+- Financial anomaly detection.
+- Economic forecasting.
+- AI financial research assistants.
+
+Clearly distinguish educational experiments from validated financial products.
+
+## 13. AI GAMES LABORATORY
+
+Create a dedicated AI Games page.
+
+The objective is to develop AI models that can learn and play games.
+
+Include:
+
+- Snake AI.
+- Chess AI.
+- Sudoku-solving AI.
+- Tic-Tac-Toe AI.
+- Maze-solving AI.
+- Racing game AI.
+- Platform game AI.
+- Reinforcement learning experiments.
+
+Cover relevant algorithms:
+
+- Minimax.
+- Alpha-beta pruning.
+- Monte Carlo Tree Search.
+- Q-learning.
+- Deep Q-Networks.
+- Policy gradient.
+- PPO.
+- Genetic algorithms.
+- Evolutionary algorithms.
+
+Highlight the future Snake AI project.
+
+It should eventually have two implementations:
+
+1. Browser-based AI using JavaScript, TypeScript and TensorFlow.js where appropriate.
+2. Desktop-based AI using Python and appropriate machine-learning frameworks.
+
+Design this section to integrate with WDA Web Programs in the future.
+
+## 14. ADDITIONAL RESEARCH AREAS
+
+Provide a flexible architecture for adding:
+
+- Robotics and embodied AI.
+- Scientific AI.
+- Geospatial AI.
+- Edge AI and TinyML.
+- Explainable AI.
+- AI safety and evaluation.
+- Knowledge graphs.
+- Neuro-symbolic AI.
+- MLOps.
+- Model deployment.
+- Autonomous systems.
+
+Do not hardcode the platform so that adding future AI research categories requires redesigning the entire application.
+
+## 15. RESEARCH AND BLOG
+
+Create a research and publishing section.
+
+It should support:
+
+- AI tutorials.
+- LLM research.
+- Machine learning articles.
+- Deep learning articles.
+- AI model comparisons.
+- AI tool reviews.
+- Technical experiments.
+- Research reports.
+- Practical programming guides.
+- AI industry developments.
+- WDA AI project documentation.
+
+Design article listing pages and individual article pages.
+
+Support:
+
+- Article titles.
+- Featured images.
+- Categories.
+- Tags.
+- Authors.
+- Publication dates.
+- Reading time.
+- Related articles.
+- Code snippets.
+- Images and diagrams.
+- Mathematical expressions.
+- Tables.
+
+The architecture should eventually support publishing through the private developer dashboard.
+
+## 16. AI PROJECTS
+
+Create a dedicated projects catalogue.
+
+Projects should be organized into categories.
+
+Each project should support:
+
+- Name.
+- Description.
+- Category.
+- Technologies.
+- Models used.
+- GitHub repository link.
+- Demonstration link.
+- Screenshots.
+- Project status.
+- Documentation.
+- Development notes.
+
+Possible statuses:
+
+- Planned.
+- Researching.
+- In Development.
+- Experimental.
+- Completed.
+- Published.
+
+Support public and private projects.
+
+Examples of future projects include:
+
+- WDA Data Analysis Agent.
+- Multi-model chatbot.
+- RAG-based research assistant.
+- Snake-playing AI.
+- AI stock research assistant.
+- Satellite image analysis model.
+- Browser-based neural network.
+- Custom image classifier.
+- AI-powered financial document analyzer.
+
+## 17. MODELS AND RESOURCES
+
+Create a Models catalogue that can eventually contain:
+
+- Large language models.
+- Coding models.
+- Image generation models.
+- Video generation models.
+- Audio models.
+- Computer vision models.
+- Embedding models.
+- Classical machine-learning models.
+
+Provide a Resources section covering:
+
+- AI frameworks.
+- Model providers.
+- AI research papers.
+- Documentation.
+- Datasets.
+- Development tools.
+- Open-source projects.
+- Learning resources.
+
+Distinguish third-party models from models developed or trained by WDA AI Labs.
+
+## 18. PRIVATE DEVELOPER DASHBOARD
+
+Prepare the frontend architecture for a private dashboard.
+
+It should eventually include:
+
+- Overview.
+- My experiments.
+- My chatbots.
+- Model configurations.
+- Training experiments.
+- Evaluation reports.
+- Research notes.
+- Datasets.
+- Model versions.
+- Project management.
+- API configuration.
+- Usage statistics.
+
+Public users must not be able to access private research projects or configuration information.
+
+Authentication and authorization should be implemented when the backend is introduced.
+
+## 19. DATA VISUALIZATION
+
+Use D3.js as the primary visualization library.
+
+Prepare reusable visualization components for:
+
+- Training-loss curves.
+- Accuracy curves.
+- Model-performance comparisons.
+- Confusion matrices.
+- Neural network visualizations.
+- Dataset distributions.
+- Feature importance.
+- Time-series predictions.
+- Model evaluation dashboards.
+- AI experiment statistics.
+
+Do not introduce Chart.js, ECharts or Recharts as alternative chart libraries.
+
+Ensure charts work on mobile screens.
+
+## 20. SECURITY AND API MANAGEMENT
+
+Security is essential.
+
+Never expose secret API keys in frontend code.
+
+Do not put provider secrets in NEXT_PUBLIC environment variables.
+
+Prepare server-side integration patterns for future model connections.
+
+Use environment variables for:
+
+- API keys.
+- Database credentials.
+- Authentication secrets.
+- Backend URLs.
+- External service credentials.
+
+Plan for:
+
+- Authentication.
+- Authorization.
+- Input validation.
+- Rate limiting.
+- Secure API endpoints.
+- Error handling.
+- Logging.
+- Request limits.
+- User data protection.
+
+Do not store sensitive user conversations or model credentials in public client-side storage.
+
+## 21. ARCHITECTURE AND CODE QUALITY
+
+Use a clean, modular, scalable folder structure.
+
+Separate:
+
+- App routes.
+- Reusable components.
+- Layout components.
+- UI components.
+- Feature modules.
+- Types and interfaces.
+- Utilities.
+- Data definitions.
+- API clients.
+- Hooks.
+- Styling.
+- Configuration.
+
+Create reusable components rather than duplicating code.
+
+Use TypeScript interfaces and types appropriately.
+
+Maintain clear naming conventions.
+
+Avoid unnecessarily complicated architecture.
+
+Avoid oversized components.
+
+Do not introduce unnecessary dependencies.
+
+Ensure the application builds successfully.
+
+## 22. DEPLOYMENT AND PERFORMANCE
+
+The website will eventually use:
+
+- Vercel for frontend deployment.
+- Render for the selected backend where appropriate.
+- Supabase PostgreSQL for the database.
+- GitHub for source control.
+
+Optimize for:
+
+- Fast initial loading.
+- Mobile performance.
+- SEO.
+- Accessibility.
+- Image optimization.
+- Code splitting.
+- Responsive layouts.
+- Good Core Web Vitals.
+- Proper metadata.
+- Clean URLs.
+
+Do not make the website dependent on external AI APIs simply to render its homepage.
+
+## 23. INITIAL IMPLEMENTATION SCOPE
+
+IMPORTANT: Today's assignment is to develop and prepare the WDA AI Labs website, not the complete AI research infrastructure.
+
+Implement:
+
+1. Complete website structure.
+2. Professional homepage.
+3. Shared WDA design system.
+4. Responsive navigation and footer.
+5. AI laboratory category pages.
+6. LLM Laboratory interface and project catalogue.
+7. Generative AI pages.
+8. Machine Learning pages.
+9. AI Agents page.
+10. WDA Data Analysis Agent showcase.
+11. Computer Vision page.
+12. AI Finance page.
+13. AI Games page.
+14. Research and Blog pages.
+15. Projects catalogue.
+16. Models and Resources pages.
+17. Initial private dashboard interface structure.
+18. Reusable components.
+19. Responsive layouts.
+20. Appropriate loading, empty and error states.
+
+Features requiring model APIs, GPU resources, authentication, persistent databases or backend processing should be clearly marked as planned or experimental until actually implemented.
+
+Do not use fake live model responses.
+
+Do not display fabricated model-performance metrics as genuine results.
+
+Do not claim that a training process, chatbot or AI agent works unless it has actually been implemented and tested.
+
+## 24. DEVELOPMENT WORKFLOW
+
+Before coding:
+
+1. Inspect the existing repository.
+2. Understand the current project structure.
+3. Inspect existing dependencies.
+4. Inspect the established WDA visual identity and available assets.
+5. Identify reusable patterns from the existing WDA projects if their repositories are available.
+6. Propose the folder structure.
+7. Identify dependencies that genuinely need installation.
+
+During development:
+
+1. Build incrementally.
+2. Maintain reusable components.
+3. Use consistent naming.
+4. Test responsive behaviour.
+5. Check navigation.
+6. Validate TypeScript.
+7. Fix errors as they arise.
+8. Avoid breaking existing functionality.
+
+After development:
+
+1. Run the production build.
+2. Fix all build errors.
+3. Check TypeScript errors.
+4. Check ESLint errors where configured.
+5. Test important routes.
+6. Test mobile layouts.
+7. Check accessibility.
+8. Check performance.
+9. Provide a summary of completed work.
+10. Document unfinished functionality and next steps.
+
+## 25. FINAL DESIGN OBJECTIVE
+
+The final product should feel like a combination of:
+
+- An AI research laboratory.
+- An AI developer platform.
+- A machine-learning experimentation environment.
+- An AI project showcase.
+- A technical knowledge and publishing platform.
+
+It should be sophisticated enough to represent the WDA ecosystem professionally while remaining practical for an individual researcher and developer to use.
+
+Build the foundation for a platform that can grow over several years.
+
+The long-term ambition is for WDA AI Labs to become a place where artificial intelligence is not merely consumed but deeply understood, experimented with, developed and applied.
+
+**Build WDA AI Labs as a serious, scalable AI research and innovation platform.**

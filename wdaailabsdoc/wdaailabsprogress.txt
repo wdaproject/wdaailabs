@@ -1,0 +1,196 @@
+================================================================================
+WDA AI LABS — DEVELOPMENT PROGRESS LOG
+================================================================================
+Date: 2026-12-22
+Platform: WDA AI Labs (Platform 04 of the World Data Analysis Project ecosystem)
+Repository: c:\Users\DELL\Documents\GitHub\wdaailabs
+Plan Reference: wdaailabsdoc/wdaailabsplan.txt
+Status: Initial Website Deployment COMPLETE (Verified Production Build)
+
+--------------------------------------------------------------------------------
+1. PHASE SUMMARY
+--------------------------------------------------------------------------------
+[DONE] Phase 0 — Repository & Ecosystem Inspection
+  - Inspected wdaailabs Next.js 16.5.3 (App Router, Turbopack, cacheComponents,
+    partialPrefetching), React 19.3.1, Tailwind CSS 4.3.3, TypeScript 5, D3 7.9.2.
+  - Inspected sibling WDA repositories (datastatviz and wdafinance) to inherit
+    the established WDA brand triad, typography, CSS tokens, navbar structure,
+    triad rule, BrandLogo emblem, footer layout, and D3.js chart container pattern.
+  - Installed required dependencies only:
+      * lucide-react (icons)
+      * @types/d3 (dev dependency for TypeScript D3 typing)
+  - No alternative chart libraries installed (strictly D3.js).
+
+[DONE] Phase 1 — Design System, Config & Data Architecture
+  - .env.example — documented server-only env vars for future Django DRF or
+    Node/Express backend, Supabase PostgreSQL, AI provider API keys, and agent
+    approval webhook. Zero secrets placed in NEXT_PUBLIC_* variables.
+  - src/app/globals.css — inherited WDA Earth Triad (Green, Brown, Blue) for
+    light and dark themes, plus selective AI secondary accents (Violet, Cyan,
+    Indigo), typography utilities (Inter, Source Serif 4, JetBrains Mono),
+    accessible focus rings, skip link, print layout, lab grid backdrop, and
+    prototype/illustrative badge tokens.
+  - src/lib/types.ts — domain interfaces (LabDefinition, ResearchTrack, AIProject,
+    ResearchArticle, ModelCatalogEntry, ResourceEntry, SearchDocument, planned
+    Supabase schema preview interfaces).
+  - src/lib/constants/brand.ts — ecosystem platforms (all 5 WDA sites), accent
+    tokens, status badges, grouped navigation definitions.
+  - Pure JavaScript utilities & illustrative generators:
+      * src/lib/utils/helpers.js (rough token estimator, ISO date formatter,
+        CSV export helper, deterministic Mulberry32 seeded PRNG)
+      * src/lib/utils/search.js (search filtering & grouping helpers)
+      * src/lib/data/illustrativeCharts.js (deterministic synthetic preview data
+        explicitly labelled as illustrative demo data)
+  - Structured TypeScript data definitions:
+      * src/lib/data/labs.ts (7 core labs, 14 LLM categories, 5 ML frameworks,
+        10 extensible additional research areas)
+      * src/lib/data/projects.ts (11 roadmap projects including flagship
+        WDA Data Analysis Agent, public & private visibility examples)
+      * src/lib/data/articles.ts (5 technical notes/guides with headings, code
+        blocks, math blocks, tables, callouts, and lists)
+      * src/lib/data/models.ts (14 catalog entries separating Third-Party models
+        from planned WDA AI Labs models)
+      * src/lib/data/resources.ts (16 curated references across 8 categories)
+      * src/lib/data/searchIndex.ts (unified global search document builder)
+  - Backend-agnostic API adapter stub:
+      * src/lib/api/client.ts (supports either Django DRF or Node.js/Express
+        via server-side WDA_AI_BACKEND_URL / WDA_AI_BACKEND_TYPE env vars)
+      * src/app/api/health/route.ts (safe health endpoint, exposes no secrets)
+
+[DONE] Phase 2 — Reusable UI & D3.js Visualization Suite
+  - src/components/ui/Primitives.tsx (BrandLogo, StatusBadge, AccentPill,
+    DemoBadge, Breadcrumbs, PageHeader, SectionHeader)
+  - src/components/ui/ProjectCard.tsx (ProjectCard, PrototypeBanner, EmptyState)
+  - D3.js & SVG visualizations (responsive, theme-aware, accessible):
+      * src/components/charts/useContainerWidth.ts
+      * src/components/charts/ChartContainer.tsx (includes ChartTooltip & CSV export)
+      * src/components/charts/NeuralNetworkDiagram.tsx (interactive layer SVG)
+      * src/components/charts/TrainingCurvesChart.tsx (loss/accuracy toggle, D3 line)
+      * src/components/charts/ConfusionMatrixChart.tsx (interactive 4x4 matrix)
+      * src/components/charts/FeatureImportanceChart.tsx (D3 horizontal bar)
+      * src/components/charts/DatasetDistributionChart.tsx (D3 histogram)
+      * src/components/charts/TimeSeriesForecastChart.tsx (D3 line + uncertainty band)
+      * src/components/charts/MetricComparisonChart.tsx (D3 architecture rubric bar)
+
+[DONE] Phase 3 — Shared Layout, Navigation, Theme & Search
+  - src/components/layout/ThemeProvider.tsx (useSyncExternalStore-based light/dark
+    theme manager persisted in localStorage['wda-theme'])
+  - src/components/layout/Navbar.tsx (grouped AI Labs dropdown, Search trigger,
+    Dashboard shortcut, Theme toggle, responsive mobile navigation drawer)
+  - src/components/layout/GlobalSearchModal.tsx (Cmd+K / Ctrl+K modal search)
+  - src/components/layout/Footer.tsx (WDA triad pills, lab links, ecosystem links)
+  - src/app/layout.tsx (fonts, metadata, anti-FOUC theme init script, skip link)
+  - src/app/loading.tsx, src/app/error.tsx, src/app/not-found.tsx
+  - src/app/robots.ts & src/app/sitemap.ts (SEO; disallows /dashboard and /api/)
+
+[DONE] Phase 4 — Homepage & All 7 AI Laboratory Pages
+  - /                              (all 14 planned homepage sections)
+  - /labs                          (7 active labs + 10 extensible future tracks)
+  - /llm-studio                    (14 LLM categories, chatbot catalogue, offline
+                                    LLMPlaygroundPrototype with prompt templates,
+                                    model selector, parameter sliders, token
+                                    estimator, comparison layout, staged JSON
+                                    payload preview — ZERO fake live AI replies)
+  - /generative-ai                 (Image, Video, Audio, Coding, Multimodal tracks
+                                    + planned experiment listing table)
+  - /machine-learning              (Paradigms, tasks, 5 frameworks, full D3.js
+                                    illustrative diagnostic suite, ML projects)
+  - /ai-agents                     (10 agent tracks, flagship callout, projects)
+  - /ai-agents/data-analysis-agent (Full WDA Data Analysis Agent showcase: 15
+                                    responsibilities, 6 epistemic labels, 4-stage
+                                    human-in-the-loop approval workflow, packet
+                                    requirements, design rubric D3 chart)
+  - /computer-vision               (9 CV tracks, disabled future upload slot,
+                                    confusion matrix preview, CV projects)
+  - /ai-finance                    (11 exploratory tracks, WDA Finance link,
+                                    strict educational disclaimer, forecast demo)
+  - /ai-games                      (8 game environments, 9 search/RL/evolutionary
+                                    algorithms, dual-track Snake AI spotlight)
+
+[DONE] Phase 5 — Catalogues, Research, Dashboard & Governance Pages
+  - /projects                      (interactive search, category, status &
+                                    public/private filters)
+  - /projects/[slug]               (11 statically generated detail pages with
+                                    objectives, architecture notes, limitations)
+  - /research                      (category & keyword filterable article list)
+  - /research/[slug]               (5 statically generated article pages with
+                                    headings, code, math, tables, callouts)
+  - /models                        (searchable catalogue separating Third-Party
+                                    vs WDA AI Labs Planned models)
+  - /resources                     (16 grouped external references)
+  - /dashboard                     (12-module private developer dashboard UI
+                                    blueprint; clearly auth-pending; no secrets)
+  - /search                        (full-page search wrapped in Suspense)
+  - /about                         (mission, stack, brand triad, 5 WDA platforms)
+  - /privacy                       (preview storage & API key hygiene statement)
+  - /terms                         (educational scope & prototype labels)
+
+--------------------------------------------------------------------------------
+2. VERIFICATION & BUILD RESULTS
+--------------------------------------------------------------------------------
+- TypeScript Check (`npx tsc --noEmit`): PASS (0 errors)
+- ESLint:
+    * Full initial run surfaced 1 error (`react-hooks/set-state-in-effect` in
+      src/components/layout/ThemeProvider.tsx), 0 warnings.
+    * Fixed ThemeProvider.tsx using `useSyncExternalStore`.
+    * Re-ran ESLint on changed files: PASS (0 errors, 0 warnings).
+- Production Build (`npm run build`, Next.js 16.5.3 Turbopack):
+    * Initial run surfaced 1 module-not-found import path in
+      src/lib/data/illustrativeCharts.js (`./helpers.js` -> `../utils/helpers.js`).
+    * Fixed import path and re-ran build:
+      PASS — Compiled in 3.1s, TypeScript in 13.3s, 43/43 static & partially
+      prerendered routes generated in 4.4s.
+- Source file composition inside src/:
+    * 46 .tsx files, 13 .ts files, 3 .js files, 1 .css file, 1 .ico file.
+    * Note: Currently predominantly TypeScript with pure-JS analytical/data
+      helpers. Future browser AI experiments (e.g., Snake AI Canvas / TF.js
+      scripts and standalone tooling) can naturally expand the JS share.
+- Security & Honesty Audit:
+    * No API keys or secrets anywhere in frontend code or NEXT_PUBLIC_* vars.
+    * Zero fake live LLM responses; playground explicitly stages JSON offline.
+    * All synthetic charts clearly badged "Illustrative Demo" or "Design Rubric".
+    * WDA Data Analysis Agent explicitly marked "Showcase Only — Not Built Yet".
+    * Private Developer Dashboard explicitly marked "Auth Pending".
+
+--------------------------------------------------------------------------------
+3. UNFINISHED / PLANNED NEXT STEPS (FUTURE PHASES)
+--------------------------------------------------------------------------------
+The following capabilities were intentionally kept out of scope for the initial
+website deployment per Section 23 of wdaailabsplan.txt:
+
+1. Backend API Service Selection & Setup
+   - Choose and scaffold either Django + Django REST Framework OR Node.js +
+     Express.js (deployed to Render).
+   - Implement endpoints defined in `PLANNED_API_ENDPOINTS` (`src/lib/api/client.ts`).
+2. Supabase PostgreSQL Database (Isolated from other WDA platforms)
+   - Provision database tables for users, profiles, AI projects, chatbot configs,
+     models, articles, experiments, evaluations, dataset metadata, training runs,
+     and private research notes.
+   - Enable pgvector extension for RAG embeddings.
+   - Enforce Row-Level Security (RLS) so public users cannot access private data.
+3. Authentication & Private Developer Dashboard
+   - Integrate auth provider (e.g., Supabase Auth / JWT sessions).
+   - Protect `/dashboard` routes and private project/note endpoints.
+   - Build CRUD forms for publishing articles and managing experiments.
+4. Real LLM Provider & Ollama Adapters
+   - Implement server-side `/llm/invoke/` proxy supporting OpenAI, Anthropic,
+     Google Gemini, and local Ollama instances with rate limiting & token logging.
+   - Connect `LLMPlaygroundPrototype` to live streaming responses.
+5. Python ML & Experiment Tracking Service
+   - Provision separable Python worker (PyTorch / Scikit-learn / TensorFlow).
+   - Feed real training-loss, accuracy, confusion matrix, and feature-importance
+     JSON logs into the existing D3.js components.
+6. WDA Data Analysis Agent (Flagship Product)
+   - Implement read-only dataset discovery over WDA datasets repository.
+   - Build sandboxed Python analysis + independent verification checks.
+   - Implement private owner DM/webhook delivery and approval queue UI.
+7. Dual-Track Snake AI & Interactive Demos
+   - Implement browser TypeScript/JavaScript + TensorFlow.js Snake AI (with
+     WDA Web Programs integration) and headless Python RL trainer.
+8. Computer Vision & Newsletter Backends
+   - Sandboxed image/GeoTIFF upload pipeline for CV Lab.
+   - Real email subscription handler for homepage research updates form.
+9. Post-Launch Browser/Device QA
+   - Manually verify mobile layouts (360px–430px), dark/light contrast, keyboard
+     navigation, and Core Web Vitals on a live `next start` or Vercel preview.
+================================================================================
